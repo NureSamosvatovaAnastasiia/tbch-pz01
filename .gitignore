@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+wallets/
+data/
+*.tmp
+.venv/
